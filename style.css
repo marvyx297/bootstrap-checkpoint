@@ -1,0 +1,21 @@
+/* Restaurant Hero */
+.restaurant-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+   url('food-hero.jpg')
+      center/cover no-repeat;
+  min-height: 80vh;
+}
+
+/* Travel Agency Hero */
+.travel-hero {
+  background: linear-gradient(rgba(0, 30, 60, 0.55), rgba(0, 30, 60, 0.55)),
+    url('travel-hero.jpg')
+      center/cover no-repeat;
+  min-height: 80vh;
+}
+
+/* Uniform Card Images */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
